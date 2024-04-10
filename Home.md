@@ -1,0 +1,7 @@
+![butterfly](https://github.com/ColtonFry/Imitation-Assignment/assets/157807270/6f80f9c2-c118-4aa6-b298-c5e995f6ec62)
+![dinosaur](https://github.com/ColtonFry/Imitation-Assignment/assets/157807270/b925b3d0-d86f-49fb-ab82-b3984d9a4e20)
+![football_field](https://github.com/ColtonFry/Imitation-Assignment/assets/157807270/2ae09fbc-6b2c-4fb5-b6dc-fe3e587015ae)
+![penguins](https://github.com/ColtonFry/Imitation-Assignment/assets/157807270/3057c917-a7bd-4676-a91f-b1a1bf097de6)
+![seagull](https://github.com/ColtonFry/Imitation-Assignment/assets/157807270/aa80b93f-56d1-44af-be1c-07c89b40a24a)
+![theater_stage](https://github.com/ColtonFry/Imitation-Assignment/assets/157807270/e32cb236-5be1-4b44-9727-bcd882146bca)
+![tic-tac-toe](https://github.com/ColtonFry/Imitation-Assignment/assets/157807270/10e941ee-2149-4a4a-bed7-db94de6b78e4)
